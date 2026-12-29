@@ -71,6 +71,10 @@ On Linux:
 4. Exit
 ```
 
+## New Feature
+
+Added a dedicated development branch for student search improvements.
+
 ## Example
 
 ```text
